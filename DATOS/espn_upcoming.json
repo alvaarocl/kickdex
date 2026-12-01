@@ -1,50 +1,6 @@
 {
- "updated_at": "2026-11-30T18:59:37Z",
+ "updated_at": "2026-12-01T03:48:38Z",
  "items": [
-  {
-   "league": "I2",
-   "league_name": "Serie B",
-   "date": "2026-11-30",
-   "time": "20:30",
-   "home": "Catanzaro",
-   "away": "Avellino",
-   "venue": "Stadio Nicola Ceravolo",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "SP2",
-   "league_name": "Segunda División",
-   "date": "2026-11-30",
-   "time": "20:30",
-   "home": "Oviedo",
-   "away": "Celta B",
-   "venue": "Estadio Carlos Tartiere",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "I1",
-   "league_name": "Serie A",
-   "date": "2026-11-30",
-   "time": "20:45",
-   "home": "Cagliari",
-   "away": "Milan",
-   "venue": "Unipol Domus",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "SP1",
-   "league_name": "La Liga",
-   "date": "2026-11-30",
-   "time": "21:00",
-   "home": "Espanol",
-   "away": "Getafe",
-   "venue": "RCDE Stadium",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
   {
    "league": "E0",
    "league_name": "Premier League",
