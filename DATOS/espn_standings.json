@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T03:48:22Z",
+ "updated_at": "2026-12-02T02:05:31Z",
  "leagues": {
   "SP1": {
    "competition_name": "2026-27 LALIGA",
@@ -689,7 +689,7 @@
   },
   "E0": {
    "competition_name": "2026-27 English Premier League",
-   "matchday": 12,
+   "matchday": 13,
    "source": "espn",
    "table": [
     {
@@ -902,6 +902,22 @@
     },
     {
      "position": 14,
+     "team": "Coventry",
+     "played": 13,
+     "won": 5,
+     "draw": 0,
+     "lost": 8,
+     "goals_for": 15,
+     "goals_against": 24,
+     "goal_diff": -9,
+     "points": 15,
+     "form": null,
+     "zone": "",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+     "zone_label": null
+    },
+    {
+     "position": 15,
      "team": "Nott'm Forest",
      "played": 12,
      "won": 3,
@@ -917,35 +933,19 @@
      "zone_label": null
     },
     {
-     "position": 15,
+     "position": 16,
      "team": "Ipswich",
-     "played": 12,
+     "played": 13,
      "won": 3,
      "draw": 3,
-     "lost": 6,
+     "lost": 7,
      "goals_for": 17,
-     "goals_against": 24,
-     "goal_diff": -7,
+     "goals_against": 26,
+     "goal_diff": -9,
      "points": 12,
      "form": null,
      "zone": "",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-     "zone_label": null
-    },
-    {
-     "position": 16,
-     "team": "Coventry",
-     "played": 12,
-     "won": 4,
-     "draw": 0,
-     "lost": 8,
-     "goals_for": 13,
-     "goals_against": 24,
-     "goal_diff": -11,
-     "points": 12,
-     "form": null,
-     "zone": "",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
      "zone_label": null
     },
     {

@@ -1,17 +1,6 @@
 {
- "updated_at": "2026-12-01T03:48:38Z",
+ "updated_at": "2026-12-02T02:05:51Z",
  "items": [
-  {
-   "league": "E0",
-   "league_name": "Premier League",
-   "date": "2026-12-01",
-   "time": "21:00",
-   "home": "Coventry",
-   "away": "Ipswich",
-   "venue": "Coventry Building Society Arena",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
   {
    "league": "SP1",
    "league_name": "La Liga",
