@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T06:59:51Z",
+ "updated_at": "2026-12-03T15:50:20Z",
  "items": [
   {
    "league": "E0",
@@ -3060,6 +3060,17 @@
    "source": "ESPN"
   },
   {
+   "league": "SP2",
+   "league_name": "Segunda División",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "home": "Sabadell",
+   "away": "Las Palmas",
+   "venue": "Estadi Municipal de la Nova Creu Alta",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
    "league": "I1",
    "league_name": "Serie A",
    "date": "2026-12-19",
@@ -3280,6 +3291,17 @@
    "source": "ESPN"
   },
   {
+   "league": "SP2",
+   "league_name": "Segunda División",
+   "date": "2026-12-19",
+   "time": "16:15",
+   "home": "Ceuta",
+   "away": "Eibar",
+   "venue": "Estadio Alfonso Murube",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
    "league": "N1",
    "league_name": "Eredivisie",
    "date": "2026-12-19",
@@ -3342,6 +3364,28 @@
    "home": "Osasuna",
    "away": "Villarreal",
    "venue": "El Sadar",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "SP2",
+   "league_name": "Segunda División",
+   "date": "2026-12-19",
+   "time": "18:30",
+   "home": "Burgos",
+   "away": "Girona",
+   "venue": "Estadio Municipal de El Plantío",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "SP2",
+   "league_name": "Segunda División",
+   "date": "2026-12-19",
+   "time": "18:30",
+   "home": "Sociedad B",
+   "away": "Cordoba",
+   "venue": "Instalaciones de Zubieta",
    "status": "scheduled",
    "source": "ESPN"
   },
@@ -3412,32 +3456,10 @@
    "source": "ESPN"
   },
   {
-   "league": "SP1",
-   "league_name": "La Liga",
-   "date": "2026-12-20",
-   "time": "",
-   "home": "Getafe",
-   "away": "Levante",
-   "venue": "Estadio Coliseum",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
    "league": "SP2",
    "league_name": "Segunda División",
-   "date": "2026-12-20",
-   "time": "",
-   "home": "Albacete",
-   "away": "Mallorca",
-   "venue": "Carlos Belmonte",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "SP2",
-   "league_name": "Segunda División",
-   "date": "2026-12-20",
-   "time": "",
+   "date": "2026-12-19",
+   "time": "21:00",
    "home": "Almeria",
    "away": "Valladolid",
    "venue": "Power Horse Stadium",
@@ -3445,101 +3467,13 @@
    "source": "ESPN"
   },
   {
-   "league": "SP2",
-   "league_name": "Segunda División",
+   "league": "SP1",
+   "league_name": "La Liga",
    "date": "2026-12-20",
    "time": "",
-   "home": "Burgos",
-   "away": "Girona",
-   "venue": "Estadio Municipal de El Plantío",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "SP2",
-   "league_name": "Segunda División",
-   "date": "2026-12-20",
-   "time": "",
-   "home": "Castellon",
-   "away": "Granada",
-   "venue": "Nou Estadi Castalia",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "SP2",
-   "league_name": "Segunda División",
-   "date": "2026-12-20",
-   "time": "",
-   "home": "Sabadell",
-   "away": "Las Palmas",
-   "venue": "Estadi Municipal de la Nova Creu Alta",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "SP2",
-   "league_name": "Segunda División",
-   "date": "2026-12-20",
-   "time": "",
-   "home": "Ceuta",
-   "away": "Eibar",
-   "venue": "Estadio Alfonso Murube",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "SP2",
-   "league_name": "Segunda División",
-   "date": "2026-12-20",
-   "time": "",
-   "home": "Andorra",
-   "away": "Cadiz",
-   "venue": "Estadi de la FAF d'Encamp",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "SP2",
-   "league_name": "Segunda División",
-   "date": "2026-12-20",
-   "time": "",
-   "home": "Celta B",
-   "away": "Eldense",
-   "venue": "Balaidos",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "SP2",
-   "league_name": "Segunda División",
-   "date": "2026-12-20",
-   "time": "",
-   "home": "Sociedad B",
-   "away": "Cordoba",
-   "venue": "Instalaciones de Zubieta",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "SP2",
-   "league_name": "Segunda División",
-   "date": "2026-12-20",
-   "time": "",
-   "home": "Sp Gijon",
-   "away": "Leganes",
-   "venue": "Estadio El Molinón-Enrique Castro \"Quini\"",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "SP2",
-   "league_name": "Segunda División",
-   "date": "2026-12-20",
-   "time": "",
-   "home": "Tenerife",
-   "away": "Oviedo",
-   "venue": "Estadio Heliodoro Rodríguez López",
+   "home": "Getafe",
+   "away": "Levante",
+   "venue": "Estadio Coliseum",
    "status": "scheduled",
    "source": "ESPN"
   },
@@ -3606,6 +3540,17 @@
    "home": "Vallecano",
    "away": "Malaga",
    "venue": "Estadio de Vallecas",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "SP2",
+   "league_name": "Segunda División",
+   "date": "2026-12-20",
+   "time": "14:00",
+   "home": "Albacete",
+   "away": "Mallorca",
+   "venue": "Carlos Belmonte",
    "status": "scheduled",
    "source": "ESPN"
   },
@@ -3720,6 +3665,17 @@
    "source": "ESPN"
   },
   {
+   "league": "SP2",
+   "league_name": "Segunda División",
+   "date": "2026-12-20",
+   "time": "16:15",
+   "home": "Tenerife",
+   "away": "Oviedo",
+   "venue": "Estadio Heliodoro Rodríguez López",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
    "league": "N1",
    "league_name": "Eredivisie",
    "date": "2026-12-20",
@@ -3786,6 +3742,28 @@
    "source": "ESPN"
   },
   {
+   "league": "SP2",
+   "league_name": "Segunda División",
+   "date": "2026-12-20",
+   "time": "18:30",
+   "home": "Andorra",
+   "away": "Cadiz",
+   "venue": "Estadi de la FAF d'Encamp",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "SP2",
+   "league_name": "Segunda División",
+   "date": "2026-12-20",
+   "time": "18:30",
+   "home": "Sp Gijon",
+   "away": "Leganes",
+   "venue": "Estadio El Molinón-Enrique Castro \"Quini\"",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
    "league": "D1",
    "league_name": "Bundesliga",
    "date": "2026-12-20",
@@ -3826,6 +3804,28 @@
    "home": "Dep. A Coruna",
    "away": "Real Madrid",
    "venue": "Riazor",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "SP2",
+   "league_name": "Segunda División",
+   "date": "2026-12-20",
+   "time": "21:00",
+   "home": "Castellon",
+   "away": "Granada",
+   "venue": "Nou Estadi Castalia",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "SP2",
+   "league_name": "Segunda División",
+   "date": "2026-12-21",
+   "time": "20:30",
+   "home": "Celta B",
+   "away": "Eldense",
+   "venue": "Balaidos",
    "status": "scheduled",
    "source": "ESPN"
   },
