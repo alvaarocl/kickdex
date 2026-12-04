@@ -1,17 +1,6 @@
 {
- "updated_at": "2026-12-03T15:50:20Z",
+ "updated_at": "2026-12-04T14:41:30Z",
  "items": [
-  {
-   "league": "E0",
-   "league_name": "Premier League",
-   "date": "2026-12-03",
-   "time": "21:00",
-   "home": "Tottenham",
-   "away": "Fulham",
-   "venue": "Tottenham Hotspur Stadium",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
   {
    "league": "D2",
    "league_name": "2. Bundesliga",
@@ -3467,17 +3456,6 @@
    "source": "ESPN"
   },
   {
-   "league": "SP1",
-   "league_name": "La Liga",
-   "date": "2026-12-20",
-   "time": "",
-   "home": "Getafe",
-   "away": "Levante",
-   "venue": "Estadio Coliseum",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
    "league": "N1",
    "league_name": "Eredivisie",
    "date": "2026-12-20",
@@ -3738,6 +3716,17 @@
    "home": "Alaves",
    "away": "Elche",
    "venue": "Mendizorrotza",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "SP1",
+   "league_name": "La Liga",
+   "date": "2026-12-20",
+   "time": "18:30",
+   "home": "Getafe",
+   "away": "Levante",
+   "venue": "Estadio Coliseum",
    "status": "scheduled",
    "source": "ESPN"
   },
