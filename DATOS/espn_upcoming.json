@@ -1,39 +1,6 @@
 {
- "updated_at": "2026-12-06T21:15:52Z",
+ "updated_at": "2026-12-07T19:04:31Z",
  "items": [
-  {
-   "league": "SP2",
-   "league_name": "Segunda División",
-   "date": "2026-12-07",
-   "time": "16:15",
-   "home": "Burgos",
-   "away": "Cadiz",
-   "venue": "Estadio Municipal de El Plantío",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "I1",
-   "league_name": "Serie A",
-   "date": "2026-12-07",
-   "time": "18:30",
-   "home": "Venezia",
-   "away": "Sassuolo",
-   "venue": "Stadio Pier Luigi Penzo",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "SP2",
-   "league_name": "Segunda División",
-   "date": "2026-12-07",
-   "time": "18:30",
-   "home": "Cordoba",
-   "away": "Las Palmas",
-   "venue": "Estadio Municipal Nuevo El Arcángel",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
   {
    "league": "F2",
    "league_name": "Ligue 2",
