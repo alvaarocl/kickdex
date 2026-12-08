@@ -1,39 +1,6 @@
 {
- "updated_at": "2026-12-07T19:04:31Z",
+ "updated_at": "2026-12-08T02:57:21Z",
  "items": [
-  {
-   "league": "F2",
-   "league_name": "Ligue 2",
-   "date": "2026-12-07",
-   "time": "20:45",
-   "home": "Rodez",
-   "away": "Reims",
-   "venue": "Stade Paul-Lignon",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "I1",
-   "league_name": "Serie A",
-   "date": "2026-12-07",
-   "time": "20:45",
-   "home": "Fiorentina",
-   "away": "Cagliari",
-   "venue": "Stadio Artemio Franchi",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "SP1",
-   "league_name": "La Liga",
-   "date": "2026-12-07",
-   "time": "21:00",
-   "home": "Sevilla",
-   "away": "Malaga",
-   "venue": "Ramón Sánchez Pizjuán Stadium",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
   {
    "league": "I2",
    "league_name": "Serie B",
@@ -3034,6 +3001,171 @@
    "home": "Crystal Palace",
    "away": "Arsenal",
    "venue": "Selhurst Park",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-29",
+   "time": "19:00",
+   "home": "Wrexham",
+   "away": "Blackburn",
+   "venue": "STōK Cae Ras",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E0",
+   "league_name": "Premier League",
+   "date": "2026-12-29",
+   "time": "20:30",
+   "home": "Hull",
+   "away": "Leeds",
+   "venue": "The MKM Stadium",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E0",
+   "league_name": "Premier League",
+   "date": "2026-12-29",
+   "time": "20:30",
+   "home": "Tottenham",
+   "away": "Brighton",
+   "venue": "Tottenham Hotspur Stadium",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-29",
+   "time": "20:45",
+   "home": "Bristol City",
+   "away": "Stoke",
+   "venue": "Ashton Gate",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-29",
+   "time": "20:45",
+   "home": "Burnley",
+   "away": "Lincoln",
+   "venue": "Turf Moor",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-29",
+   "time": "20:45",
+   "home": "Derby",
+   "away": "Sheffield United",
+   "venue": "Pride Park",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-29",
+   "time": "20:45",
+   "home": "Middlesbrough",
+   "away": "Bolton",
+   "venue": "Riverside Stadium",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-29",
+   "time": "20:45",
+   "home": "Millwall",
+   "away": "Portsmouth",
+   "venue": "The Den",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-29",
+   "time": "20:45",
+   "home": "Norwich",
+   "away": "Charlton",
+   "venue": "Carrow Road",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-29",
+   "time": "20:45",
+   "home": "Swansea",
+   "away": "QPR",
+   "venue": "Swansea.com Stadium",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-29",
+   "time": "20:45",
+   "home": "Watford",
+   "away": "Wolves",
+   "venue": "Vicarage Road",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-29",
+   "time": "20:45",
+   "home": "West Brom",
+   "away": "Preston",
+   "venue": "The Hawthorns",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-29",
+   "time": "21:00",
+   "home": "Birmingham",
+   "away": "Cardiff",
+   "venue": "St. Andrew's Stadium",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E0",
+   "league_name": "Premier League",
+   "date": "2026-12-29",
+   "time": "21:15",
+   "home": "Everton",
+   "away": "Man City",
+   "venue": "Hill Dickinson Stadium",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2026-12-29",
+   "time": "21:15",
+   "home": "Southampton",
+   "away": "West Ham",
+   "venue": "St. Mary's Stadium",
    "status": "scheduled",
    "source": "ESPN"
   }
