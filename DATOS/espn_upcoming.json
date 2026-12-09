@@ -1,182 +1,6 @@
 {
- "updated_at": "2026-12-08T18:08:28Z",
+ "updated_at": "2026-12-09T00:03:20Z",
  "items": [
-  {
-   "league": "I2",
-   "league_name": "Serie B",
-   "date": "2026-12-08",
-   "time": "19:30",
-   "home": "Sampdoria",
-   "away": "Modena",
-   "venue": "Stadio Luigi Ferraris",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "E1",
-   "league_name": "Championship",
-   "date": "2026-12-08",
-   "time": "20:45",
-   "home": "Blackburn",
-   "away": "Norwich",
-   "venue": "Ewood Park",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "E1",
-   "league_name": "Championship",
-   "date": "2026-12-08",
-   "time": "20:45",
-   "home": "Millwall",
-   "away": "Sheffield United",
-   "venue": "The Den",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "E1",
-   "league_name": "Championship",
-   "date": "2026-12-08",
-   "time": "20:45",
-   "home": "QPR",
-   "away": "Wolves",
-   "venue": "MATRADE Loftus Road",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "E1",
-   "league_name": "Championship",
-   "date": "2026-12-08",
-   "time": "20:45",
-   "home": "Swansea",
-   "away": "Bolton",
-   "venue": "Swansea.com Stadium",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "E1",
-   "league_name": "Championship",
-   "date": "2026-12-08",
-   "time": "20:45",
-   "home": "West Brom",
-   "away": "Cardiff",
-   "venue": "The Hawthorns",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "E1",
-   "league_name": "Championship",
-   "date": "2026-12-08",
-   "time": "20:45",
-   "home": "Wrexham",
-   "away": "Charlton",
-   "venue": "STōK Cae Ras",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "CL",
-   "league_name": "Champions League",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "home": "AEK Athens",
-   "away": "Galatasaray",
-   "venue": "OPAP Arena",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "CL",
-   "league_name": "Champions League",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "home": "Roma",
-   "away": "Sporting CP",
-   "venue": "Olimpico",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "CL",
-   "league_name": "Champions League",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "home": "Aston Villa",
-   "away": "PSG",
-   "venue": "Villa Park",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "CL",
-   "league_name": "Champions League",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "home": "Barcelona",
-   "away": "Man City",
-   "venue": "Spotify Camp Nou",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "CL",
-   "league_name": "Champions League",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "home": "Bayern Munich",
-   "away": "Slavia Prague",
-   "venue": "Allianz Arena",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "CL",
-   "league_name": "Champions League",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "home": "Man United",
-   "away": "RB Leipzig",
-   "venue": "Old Trafford",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "CL",
-   "league_name": "Champions League",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "home": "Napoli",
-   "away": "Club Brugge",
-   "venue": "Stadio Diego Armando Maradona",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "E1",
-   "league_name": "Championship",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "home": "Birmingham",
-   "away": "Watford",
-   "venue": "St. Andrew's Stadium",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
-  {
-   "league": "E1",
-   "league_name": "Championship",
-   "date": "2026-12-08",
-   "time": "21:00",
-   "home": "West Ham",
-   "away": "Middlesbrough",
-   "venue": "London Stadium",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
   {
    "league": "CL",
    "league_name": "Champions League",
@@ -3100,6 +2924,83 @@
    "home": "Southampton",
    "away": "West Ham",
    "venue": "St. Mary's Stadium",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E0",
+   "league_name": "Premier League",
+   "date": "2026-12-30",
+   "time": "20:30",
+   "home": "Coventry",
+   "away": "Brentford",
+   "venue": "Coventry Building Society Arena",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E0",
+   "league_name": "Premier League",
+   "date": "2026-12-30",
+   "time": "20:30",
+   "home": "Crystal Palace",
+   "away": "Bournemouth",
+   "venue": "Selhurst Park",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E0",
+   "league_name": "Premier League",
+   "date": "2026-12-30",
+   "time": "20:30",
+   "home": "Fulham",
+   "away": "Arsenal",
+   "venue": "Craven Cottage",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E0",
+   "league_name": "Premier League",
+   "date": "2026-12-30",
+   "time": "20:30",
+   "home": "Man United",
+   "away": "Sunderland",
+   "venue": "Old Trafford",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E0",
+   "league_name": "Premier League",
+   "date": "2026-12-30",
+   "time": "20:30",
+   "home": "Newcastle",
+   "away": "Nott'm Forest",
+   "venue": "St. James' Park",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E0",
+   "league_name": "Premier League",
+   "date": "2026-12-30",
+   "time": "21:15",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "venue": "Villa Park",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E0",
+   "league_name": "Premier League",
+   "date": "2026-12-30",
+   "time": "21:15",
+   "home": "Ipswich",
+   "away": "Chelsea",
+   "venue": "Portman Road",
    "status": "scheduled",
    "source": "ESPN"
   }

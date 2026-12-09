@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T18:08:28Z",
+ "updated_at": "2026-12-09T00:03:20Z",
  "items": {
   "CL|2026-09-08|AEK Athens|LASK Linz": {
    "league": "CL",
@@ -1195,6 +1195,123 @@
    "status": "finished",
    "source": "ESPN",
    "home_score": 2,
+   "away_score": 2
+  },
+  "CL|2026-12-08|AEK Athens|Galatasaray": {
+   "league": "CL",
+   "league_name": "Champions League",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "home": "AEK Athens",
+   "away": "Galatasaray",
+   "venue": "OPAP Arena",
+   "status": "finished",
+   "source": "ESPN",
+   "home_score": 3,
+   "away_score": 3
+  },
+  "CL|2026-12-08|Aston Villa|PSG": {
+   "league": "CL",
+   "league_name": "Champions League",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "home": "Aston Villa",
+   "away": "PSG",
+   "venue": "Villa Park",
+   "status": "finished",
+   "source": "ESPN",
+   "home_score": 1,
+   "away_score": 1
+  },
+  "CL|2026-12-08|Barcelona|Man City": {
+   "league": "CL",
+   "league_name": "Champions League",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "home": "Barcelona",
+   "away": "Man City",
+   "venue": "Spotify Camp Nou",
+   "status": "finished",
+   "source": "ESPN",
+   "home_score": 2,
+   "away_score": 1
+  },
+  "CL|2026-12-08|Bayern Munich|Slavia Prague": {
+   "league": "CL",
+   "league_name": "Champions League",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "home": "Bayern Munich",
+   "away": "Slavia Prague",
+   "venue": "Allianz Arena",
+   "status": "finished",
+   "source": "ESPN",
+   "home_score": 3,
+   "away_score": 5
+  },
+  "CL|2026-12-08|Man United|RB Leipzig": {
+   "league": "CL",
+   "league_name": "Champions League",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "home": "Man United",
+   "away": "RB Leipzig",
+   "venue": "Old Trafford",
+   "status": "finished",
+   "source": "ESPN",
+   "home_score": 1,
+   "away_score": 1
+  },
+  "CL|2026-12-08|Napoli|Club Brugge": {
+   "league": "CL",
+   "league_name": "Champions League",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "home": "Napoli",
+   "away": "Club Brugge",
+   "venue": "Stadio Diego Armando Maradona",
+   "status": "finished",
+   "source": "ESPN",
+   "home_score": 2,
+   "away_score": 1
+  },
+  "CL|2026-12-08|Roma|Sporting CP": {
+   "league": "CL",
+   "league_name": "Champions League",
+   "date": "2026-12-08",
+   "time": "21:00",
+   "home": "Roma",
+   "away": "Sporting CP",
+   "venue": "Olimpico",
+   "status": "finished",
+   "source": "ESPN",
+   "home_score": 0,
+   "away_score": 0
+  },
+  "CL|2026-12-08|Viking FK|Feyenoord": {
+   "league": "CL",
+   "league_name": "Champions League",
+   "date": "2026-12-08",
+   "time": "18:45",
+   "home": "Viking FK",
+   "away": "Feyenoord",
+   "venue": "Viking Stadion",
+   "status": "finished",
+   "source": "ESPN",
+   "home_score": 3,
+   "away_score": 2
+  },
+  "CL|2026-12-08|Villarreal|Sabah FK": {
+   "league": "CL",
+   "league_name": "Champions League",
+   "date": "2026-12-08",
+   "time": "18:45",
+   "home": "Villarreal",
+   "away": "Sabah FK",
+   "venue": "Estadio de la Cerámica",
+   "status": "finished",
+   "source": "ESPN",
+   "home_score": 4,
    "away_score": 2
   }
  }
