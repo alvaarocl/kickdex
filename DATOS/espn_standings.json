@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T00:03:05Z",
+ "updated_at": "2026-12-09T20:41:11Z",
  "leagues": {
   "SP1": {
    "competition_name": "2026-27 LALIGA",
@@ -88,6 +88,22 @@
     },
     {
      "position": 6,
+     "team": "Athletic Club",
+     "played": 15,
+     "won": 6,
+     "draw": 5,
+     "lost": 4,
+     "goals_for": 25,
+     "goals_against": 16,
+     "goal_diff": 9,
+     "points": 23,
+     "form": null,
+     "zone": "uel",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+     "zone_label": "Europa League"
+    },
+    {
+     "position": 7,
      "team": "Sociedad",
      "played": 16,
      "won": 7,
@@ -98,12 +114,12 @@
      "goal_diff": -8,
      "points": 22,
      "form": null,
-     "zone": "uel",
+     "zone": "uecl",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-     "zone_label": "Europa League"
+     "zone_label": "Conference League qualifying"
     },
     {
-     "position": 7,
+     "position": 8,
      "team": "Villarreal",
      "played": 15,
      "won": 6,
@@ -114,24 +130,8 @@
      "goal_diff": 4,
      "points": 21,
      "form": null,
-     "zone": "uecl",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-     "zone_label": "Conference League qualifying"
-    },
-    {
-     "position": 8,
-     "team": "Athletic Club",
-     "played": 14,
-     "won": 5,
-     "draw": 5,
-     "lost": 4,
-     "goals_for": 20,
-     "goals_against": 16,
-     "goal_diff": 4,
-     "points": 20,
-     "form": null,
      "zone": "",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
      "zone_label": null
     },
     {
@@ -201,13 +201,13 @@
     {
      "position": 13,
      "team": "Vallecano",
-     "played": 14,
+     "played": 15,
      "won": 5,
      "draw": 3,
-     "lost": 6,
+     "lost": 7,
      "goals_for": 18,
-     "goals_against": 23,
-     "goal_diff": -5,
+     "goals_against": 28,
+     "goal_diff": -10,
      "points": 18,
      "form": null,
      "zone": "",
@@ -1820,13 +1820,13 @@
     {
      "position": 6,
      "team": "Avellino",
-     "played": 15,
+     "played": 16,
      "won": 6,
      "draw": 5,
-     "lost": 4,
+     "lost": 5,
      "goals_for": 23,
-     "goals_against": 15,
-     "goal_diff": 8,
+     "goals_against": 16,
+     "goal_diff": 7,
      "points": 23,
      "form": null,
      "zone": "po",
@@ -1883,6 +1883,22 @@
     },
     {
      "position": 10,
+     "team": "Verona",
+     "played": 16,
+     "won": 5,
+     "draw": 6,
+     "lost": 5,
+     "goals_for": 25,
+     "goals_against": 21,
+     "goal_diff": 4,
+     "points": 21,
+     "form": null,
+     "zone": "",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
+     "zone_label": null
+    },
+    {
+     "position": 11,
      "team": "Sampdoria",
      "played": 16,
      "won": 6,
@@ -1898,7 +1914,7 @@
      "zone_label": null
     },
     {
-     "position": 11,
+     "position": 12,
      "team": "Cremonese",
      "played": 15,
      "won": 5,
@@ -1914,7 +1930,7 @@
      "zone_label": null
     },
     {
-     "position": 12,
+     "position": 13,
      "team": "Sudtirol",
      "played": 15,
      "won": 4,
@@ -1927,22 +1943,6 @@
      "form": null,
      "zone": "",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
-     "zone_label": null
-    },
-    {
-     "position": 13,
-     "team": "Verona",
-     "played": 15,
-     "won": 4,
-     "draw": 6,
-     "lost": 5,
-     "goals_for": 24,
-     "goals_against": 21,
-     "goal_diff": 3,
-     "points": 18,
-     "form": null,
-     "zone": "",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
      "zone_label": null
     },
     {
@@ -3590,14 +3590,14 @@
     {
      "position": 4,
      "team": "Como",
-     "played": 5,
+     "played": 6,
      "won": 4,
-     "draw": 0,
+     "draw": 1,
      "lost": 1,
      "goals_for": 20,
      "goals_against": 6,
      "goal_diff": 14,
-     "points": 12,
+     "points": 13,
      "form": null,
      "zone": "r16",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
@@ -3605,6 +3605,22 @@
     },
     {
      "position": 5,
+     "team": "Betis",
+     "played": 6,
+     "won": 4,
+     "draw": 1,
+     "lost": 1,
+     "goals_for": 10,
+     "goals_against": 6,
+     "goal_diff": 4,
+     "points": 13,
+     "form": null,
+     "zone": "r16",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+     "zone_label": "Qualifies for round of 16"
+    },
+    {
+     "position": 6,
      "team": "Liverpool",
      "played": 5,
      "won": 4,
@@ -3617,22 +3633,6 @@
      "form": null,
      "zone": "r16",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-     "zone_label": "Qualifies for round of 16"
-    },
-    {
-     "position": 6,
-     "team": "Betis",
-     "played": 5,
-     "won": 4,
-     "draw": 0,
-     "lost": 1,
-     "goals_for": 10,
-     "goals_against": 6,
-     "goal_diff": 4,
-     "points": 12,
-     "form": null,
-     "zone": "r16",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
      "zone_label": "Qualifies for round of 16"
     },
     {
@@ -3829,6 +3829,22 @@
     },
     {
      "position": 19,
+     "team": "Shakhtar Donetsk",
+     "played": 6,
+     "won": 2,
+     "draw": 1,
+     "lost": 3,
+     "goals_for": 7,
+     "goals_against": 5,
+     "goal_diff": 2,
+     "points": 7,
+     "form": null,
+     "zone": "kopo",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+     "zone_label": "Knockout phase playoffs - unseeded"
+    },
+    {
+     "position": 20,
      "team": "Stuttgart",
      "played": 5,
      "won": 2,
@@ -3844,7 +3860,7 @@
      "zone_label": "Knockout phase playoffs - unseeded"
     },
     {
-     "position": 20,
+     "position": 21,
      "team": "Ath Madrid",
      "played": 5,
      "won": 2,
@@ -3860,7 +3876,7 @@
      "zone_label": "Knockout phase playoffs - unseeded"
     },
     {
-     "position": 21,
+     "position": 22,
      "team": "Viking FK",
      "played": 6,
      "won": 2,
@@ -3876,7 +3892,7 @@
      "zone_label": "Knockout phase playoffs - unseeded"
     },
     {
-     "position": 22,
+     "position": 23,
      "team": "Napoli",
      "played": 6,
      "won": 2,
@@ -3892,7 +3908,7 @@
      "zone_label": "Knockout phase playoffs - unseeded"
     },
     {
-     "position": 23,
+     "position": 24,
      "team": "RB Leipzig",
      "played": 6,
      "won": 2,
@@ -3908,7 +3924,7 @@
      "zone_label": "Knockout phase playoffs - unseeded"
     },
     {
-     "position": 24,
+     "position": 25,
      "team": "Bodo/Glimt",
      "played": 5,
      "won": 2,
@@ -3919,12 +3935,12 @@
      "goal_diff": -4,
      "points": 7,
      "form": null,
-     "zone": "kopo",
+     "zone": "out",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
-     "zone_label": "Knockout phase playoffs - unseeded"
+     "zone_label": "Eliminated"
     },
     {
-     "position": 25,
+     "position": 26,
      "team": "Roma",
      "played": 6,
      "won": 1,
@@ -3940,7 +3956,7 @@
      "zone_label": "Eliminated"
     },
     {
-     "position": 26,
+     "position": 27,
      "team": "LASK Linz",
      "played": 5,
      "won": 2,
@@ -3956,7 +3972,7 @@
      "zone_label": "Eliminated"
     },
     {
-     "position": 27,
+     "position": 28,
      "team": "FC Porto",
      "played": 5,
      "won": 2,
@@ -3969,22 +3985,6 @@
      "form": null,
      "zone": "out",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-     "zone_label": "Eliminated"
-    },
-    {
-     "position": 28,
-     "team": "Shakhtar Donetsk",
-     "played": 5,
-     "won": 1,
-     "draw": 1,
-     "lost": 3,
-     "goals_for": 4,
-     "goals_against": 5,
-     "goal_diff": -1,
-     "points": 4,
-     "form": null,
-     "zone": "out",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
      "zone_label": "Eliminated"
     },
     {
@@ -4102,13 +4102,13 @@
     {
      "position": 36,
      "team": "Slovan Bratislava",
-     "played": 5,
+     "played": 6,
      "won": 0,
      "draw": 0,
-     "lost": 5,
+     "lost": 6,
      "goals_for": 1,
-     "goals_against": 19,
-     "goal_diff": -18,
+     "goals_against": 22,
+     "goal_diff": -21,
      "points": 0,
      "form": null,
      "zone": "out",
