@@ -787,6 +787,22 @@ def _merge_fixture_lists(primary: list[dict], secondary: list[dict]) -> list[dic
     return list(merged.values())
 
 
+def _align_rescheduled(csv_items: list[dict], fd_items: list[dict]) -> None:
+    """Un partido aplazado o reanudado puede tener fechas distintas en
+    football-data.co.uk (la original) y FixtureDownload (la nueva). En una liga
+    cada local-visitante se juega una vez, así que se cruzan por equipos y se
+    dejan con la misma fecha; si no, el calendario lo contaría dos veces."""
+    fd_by_teams = {(f["league"], f["home"], f["away"]): f for f in fd_items}
+    for item in csv_items:
+        match = fd_by_teams.get((item["league"], item["home"], item["away"]))
+        if not match or match["date"] == item["date"]:
+            continue
+        if match.get("time"):
+            item["date"], item["time"] = match["date"], match["time"]
+        else:  # FixtureDownload sin hora = fecha provisional
+            match["date"], match["time"] = item["date"], item.get("time", "")
+
+
 def _merge_espn_upcoming(upcoming: list[dict], calendar: list[dict], fd_status: dict, now) -> tuple[list, list]:
     """Próximos partidos de ESPN (DATOS/espn_upcoming.json):
     - ligas sin FixtureDownload (segundas divisiones): se añaden; antes
@@ -953,6 +969,7 @@ def build_fixtures(df, leagues_json: dict | None = None) -> dict:
             fd_status = {"source": "fixturedownload", "ok": False, "error": str(exc)}
             print(f"  Warning FixtureDownload calendar: {exc}")
 
+    _align_rescheduled(calendar, fd_calendar)
     recent = _merge_fixture_lists(primary=recent, secondary=fd_recent)
     upcoming = _merge_fixture_lists(primary=fd_upcoming, secondary=upcoming)
     calendar = _merge_fixture_lists(primary=calendar, secondary=fd_calendar)

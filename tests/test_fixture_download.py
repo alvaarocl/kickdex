@@ -34,3 +34,29 @@ def test_midnight_utc_is_treated_as_unconfirmed_kickoff():
     # Marcador de FixtureDownload: no es "viernes 02:00" en Madrid.
     assert _local_date_time(datetime(2026, 10, 9, 0, 0, tzinfo=timezone.utc), madrid) == ("2026-10-09", "")
     assert _local_date_time(datetime(2026, 10, 10, 13, 30, tzinfo=timezone.utc), madrid) == ("2026-10-10", "15:30")
+
+
+def _match(date, time, **extra):
+    return {"league": "SP1", "date": date, "time": time, "home": "Vallecano", "away": "Athletic Club", **extra}
+
+
+def test_rescheduled_match_is_counted_once():
+    from scripts.build_data import _align_rescheduled, _merge_fixture_lists
+
+    # Suspendido el 10 de octubre y terminado el 9 de diciembre.
+    csv = [_match("2026-10-10", "13:00", home_score=0, away_score=5, status="finished")]
+    feed = [_match("2026-12-09", "20:00", status="finished", round=8)]
+    _align_rescheduled(csv, feed)
+    merged = _merge_fixture_lists(primary=csv, secondary=feed)
+    assert len(merged) == 1
+    assert (merged[0]["date"], merged[0]["time"], merged[0]["away_score"], merged[0]["round"]) == ("2026-12-09", "20:00", 5, 8)
+
+
+def test_provisional_feed_date_gives_way_to_the_played_one():
+    from scripts.build_data import _align_rescheduled, _merge_fixture_lists
+
+    csv = [_match("2026-10-10", "13:00", status="finished")]
+    feed = [_match("2026-10-09", "", status="finished")]
+    _align_rescheduled(csv, feed)
+    merged = _merge_fixture_lists(primary=csv, secondary=feed)
+    assert [m["date"] for m in merged] == ["2026-10-10"]
