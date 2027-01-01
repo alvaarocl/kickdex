@@ -1,17 +1,6 @@
 {
- "updated_at": "2026-12-31T20:30:57Z",
+ "updated_at": "2027-01-01T14:52:27Z",
  "items": [
-  {
-   "league": "E1",
-   "league_name": "Championship",
-   "date": "2027-01-01",
-   "time": "13:30",
-   "home": "Millwall",
-   "away": "Wolves",
-   "venue": "The Den",
-   "status": "scheduled",
-   "source": "ESPN"
-  },
   {
    "league": "E1",
    "league_name": "Championship",
@@ -3133,6 +3122,149 @@
    "home": "Viking FK",
    "away": "PSV Eindhoven",
    "venue": "Viking Stadion",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "D2",
+   "league_name": "2. Bundesliga",
+   "date": "2027-01-22",
+   "time": "18:30",
+   "home": "Dresden",
+   "away": "Nurnberg",
+   "venue": "Rudolf Harbig Stadium",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "D2",
+   "league_name": "2. Bundesliga",
+   "date": "2027-01-22",
+   "time": "18:30",
+   "home": "Braunschweig",
+   "away": "Magdeburg",
+   "venue": "Eintracht-Stadion",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "F2",
+   "league_name": "Ligue 2",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "home": "Boulogne",
+   "away": "Sochaux",
+   "venue": "Stade de la Libération",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "F2",
+   "league_name": "Ligue 2",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "home": "Dunkerque",
+   "away": "Nantes",
+   "venue": "Stade Marcel-Tribut",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "F2",
+   "league_name": "Ligue 2",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "home": "Grenoble",
+   "away": "Montpellier",
+   "venue": "Stade des Alpes",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "F2",
+   "league_name": "Ligue 2",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "home": "Rodez",
+   "away": "Annecy",
+   "venue": "Stade Paul-Lignon",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "F2",
+   "league_name": "Ligue 2",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "home": "Laval",
+   "away": "Pau FC",
+   "venue": "Stade Francis Le Basser",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "N1",
+   "league_name": "Eredivisie",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "home": "Excelsior",
+   "away": "For Sittard",
+   "venue": "Stadion Woudestein",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "D1",
+   "league_name": "Bundesliga",
+   "date": "2027-01-22",
+   "time": "20:30",
+   "home": "Werder Bremen",
+   "away": "Freiburg",
+   "venue": "Weserstadion",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "I2",
+   "league_name": "Serie B",
+   "date": "2027-01-22",
+   "time": "20:30",
+   "home": "Cesena",
+   "away": "Benevento",
+   "venue": "Estadio Dino Manuzzi",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "F1",
+   "league_name": "Ligue 1",
+   "date": "2027-01-22",
+   "time": "20:45",
+   "home": "Troyes",
+   "away": "Monaco",
+   "venue": "Stade de l'Aube",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "I1",
+   "league_name": "Serie A",
+   "date": "2027-01-22",
+   "time": "20:45",
+   "home": "Bologna",
+   "away": "Atalanta",
+   "venue": "Renato Dall'Ara",
+   "status": "scheduled",
+   "source": "ESPN"
+  },
+  {
+   "league": "E1",
+   "league_name": "Championship",
+   "date": "2027-01-22",
+   "time": "21:00",
+   "home": "Preston",
+   "away": "Stoke",
+   "venue": "Deepdale",
    "status": "scheduled",
    "source": "ESPN"
   }
