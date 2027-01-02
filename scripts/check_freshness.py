@@ -89,7 +89,7 @@ def check(now: datetime | None = None) -> list[str]:
 MAX_REFEREE_LAG_DAYS = 14
 # Ligas con una fuente de árbitros operativa. En el resto el retraso se informa
 # sin fallar: no hay nada que arreglar hasta que se añada una fuente.
-REFEREE_LEAGUES_WITH_SOURCE = {"SP1", "E0", "E1", "I1", "D1", "F1", "N1"}
+REFEREE_LEAGUES_WITH_SOURCE = {"CL", "SP1", "E0", "E1", "I1", "D1", "F1", "N1"}
 
 
 def referee_lag(last_match: dict[str, str], last_referee: dict[str, str]) -> dict[str, int]:

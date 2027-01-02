@@ -147,7 +147,7 @@ jobs:
           test ! -f DATOS/suspensions_manual.csv || git add DATOS/suspensions_manual.csv
           git diff --staged --quiet || git commit -m "chore: update data $(date -u +%Y-%m-%d) [skip ci]"
           # El workflow de directo puede haber empujado mientras tanto.
-          git pull --rebase -X theirs origin main || true
+          git pull --rebase -X theirs origin "$GITHUB_REF_NAME" || true
           git push
 
       - name: Data freshness watchdog
