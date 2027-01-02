@@ -33,6 +33,7 @@ RECENT_SEASONS = 3
 MATCH_COLS = ["d", "lg", "opp", "h", "gf", "ga", "htf", "hta", "s", "sa", "st", "sta", "c", "ca",
               "f", "fa", "y", "ya", "r", "ra", "ref", "ow", "od", "ol"]
 PLAYER_COLS = ["d", "lg", "opp", "h", "xi", "min", "gls", "ast", "sh", "sot", "fls", "fld", "y", "r"]
+ALLOWED_COLS = ["d", "lg", "h", "min", "sh", "sot", "fls", "fld", "y"]
 # columna propia → (columna del local, columna del visitante) en football-data
 PAIRS = {"gf": ("FTHG", "FTAG"), "htf": ("HTHG", "HTAG"), "s": ("HS", "AS"), "st": ("HST", "AST"),
          "c": ("HC", "AC"), "f": ("HF", "AF"), "y": ("HY", "AY"), "r": ("HR", "AR")}
@@ -133,6 +134,46 @@ def player_log(rows: Iterable[dict[str, str]]) -> dict[str, list[dict[str, Any]]
     return out
 
 
+def line_of(position: str | None) -> str | None:
+    """Línea del campo a partir del código de ESPN ("CD-L" → D)."""
+    code = (position or "").split("-")[0]
+    if code == "G":
+        return "G"
+    if code in {"D", "CD", "CB", "LB", "RB", "LWB", "RWB", "SW"}:
+        return "D"
+    if code in {"M", "CM", "DM", "AM", "LM", "RM", "RCM", "LCM"}:
+        return "M"
+    if code in {"F", "CF", "LF", "RF", "ST", "LW", "RW", "S", "RCF", "LCF"}:
+        return "F"
+    return None
+
+
+def allowed_by_line(rows: Iterable[dict[str, str]]) -> dict[str, dict[str, list]]:
+    """Lo que cada equipo concede a cada línea rival, partido a partido.
+
+    equipo → línea → [[fecha, liga, en casa, minutos, tiros, a puerta, faltas hechas
+    por esa línea, faltas que le hicieron, amarillas]]. El suplente cuenta en su
+    posición habitual, porque ESPN solo lo marca como SUB."""
+    rows = [r for r in rows if (_int(r["minutes"]) or 0) > 0]
+    usual: dict[str, list[str]] = defaultdict(list)
+    for r in rows:
+        if line_of(r["position"]):
+            usual[r["player_id"]].append(line_of(r["position"]))
+    games: dict[tuple, list[int]] = {}
+    for r in rows:
+        seen = usual.get(r["player_id"])
+        line = line_of(r["position"]) or (max(set(seen), key=seen.count) if seen else None)
+        if not line or line == "G":
+            continue
+        acc = games.setdefault((r["opponent"], line, r["date"], r["league"], int(r["venue"] == "A")), [0] * 6)
+        for i, k in enumerate(("minutes", "sh", "sot", "fls", "fld", "crdy")):
+            acc[i] += _int(r[k]) or 0
+    out: dict[str, dict[str, list]] = defaultdict(lambda: defaultdict(list))
+    for (team, line, day, lg, home), vals in sorted(games.items(), key=lambda kv: (kv[0][0], kv[0][1], kv[0][2])):
+        out[team][line].append([day, lg, home, *vals])
+    return out
+
+
 def split_recent(matches: list[dict], season_start_year: int) -> tuple[list[dict], list[dict]]:
     cut = f"{season_start_year - RECENT_SEASONS + 1}-07-01"
     return [m for m in matches if m["d"] >= cut], [m for m in matches if m["d"] < cut]
@@ -161,6 +202,7 @@ def build(df, player_rows: list[dict[str, str]], assets: dict[str, dict], season
     for team, m in espn_sides(player_rows):
         derived[team].append(m)
     squads = player_log(player_rows)
+    allowed = allowed_by_line(player_rows)
 
     written, teams, players = 0, [], []
     for key, asset in sorted(assets.items()):
@@ -169,7 +211,8 @@ def build(df, player_rows: list[dict[str, str]], assets: dict[str, dict], season
         written += _write(out / "team" / f"{slug}.json", {
             "key": key, "league": asset.get("league"), "last": recent[-1]["d"] if recent else None,
             "cols": MATCH_COLS, "matches": _rows(recent),
-            "pcols": PLAYER_COLS, "players": squads.get(key, []), "older": len(old),
+            "pcols": PLAYER_COLS, "players": squads.get(key, []),
+            "acols": ALLOWED_COLS, "allowed": allowed.get(key, {}), "older": len(old),
         })
         if old:
             written += _write(out / "history" / f"{slug}.json", {"cols": MATCH_COLS, "matches": _rows(old)})

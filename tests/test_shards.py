@@ -48,3 +48,11 @@ def test_escritura_estable(tmp_path):
     team = json.loads((tmp_path / "team/a.json").read_text())
     assert team["older"] == 1 and len(team["matches"]) == 1 and team["players"][0]["id"] == "1"
     assert "NaN" not in (tmp_path / "team/a.json").read_text()
+
+
+def test_concedido_por_linea_usa_la_posicion_habitual_del_suplente():
+    rows = [p("B", "A", position="RF", sh="3"), p("B", "A", date="2026-12-09", position="SUB", sh="2", minutes="20"),
+            p("B", "A", "7", position="CD-L", fls="2"), p("B", "A", "8", position="SUB", sh="9")]
+    got = bs.allowed_by_line(rows)["A"]
+    assert got["F"] == [["2026-12-02", "SP1", 1, 90, 3, 0, 0, 0, 0], ["2026-12-09", "SP1", 1, 20, 2, 0, 0, 0, 0]]
+    assert got["D"][0][6] == 2 and set(got) == {"F", "D"}
