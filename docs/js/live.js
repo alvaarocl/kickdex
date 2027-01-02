@@ -10,18 +10,18 @@
  * ejecutaba cada 4-7 h en la práctica (oct-2026), inservible para un directo.
  *
  * Cadencia adaptativa (solo con la pestaña Directo abierta y visible):
- *   partido en juego → 30 s · partidos más tarde hoy → 2 min · nada → 10 min.
+ *   partido en juego → 5 s · partidos más tarde hoy → 2 min · nada → 10 min.
  */
 
 "use strict";
 
-const ESPN_SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={date}";
-const ESPN_SLUGS = {
-  SP1: "esp.1", SP2: "esp.2", E0: "eng.1", E1: "eng.2", I1: "ita.1", I2: "ita.2",
-  D1: "ger.1", D2: "ger.2", F1: "fra.1", F2: "fra.2", N1: "ned.1",
-  CL: "uefa.champions",
+const ESPN_SCOREBOARD = "https://site.api.espn.com/apis/site/v2/sports/soccer/all/scoreboard?dates={date}&limit=500";
+// Id de liga en ESPN (ev.uid = "s:600~l:{id}~e:…") → código de Kickdex.
+const ESPN_LEAGUE_IDS = {
+  740: "SP1", 3921: "SP2", 700: "E0", 3914: "E1", 730: "I1", 3931: "I2",
+  720: "D1", 3927: "D2", 710: "F1", 3926: "F2", 725: "N1", 775: "CL",
 };
-const LIVE_MS = { live: 30000, today: 120000, idle: 600000 };
+const LIVE_MS = { live: 5000, today: 120000, idle: 600000 };
 
 let _liveTimer = null;
 let _liveScores = {};      // id -> "h-a" del refresco anterior (para el destello)
@@ -74,19 +74,14 @@ async function refreshLive() {
     if (!APP.espnTeams) APP.espnTeams = await fetchJSON("espn_teams.json").catch(() => ({ leagues: {} }));
     // ?livedate=YYYYMMDD permite revisar un día concreto (pruebas).
     const date = new URLSearchParams(location.search).get("livedate") || todayStamp();
-    const codes = Object.keys(ESPN_SLUGS);
-    const settled = await Promise.allSettled(codes.map(code =>
-      fetchWithTimeout(ESPN_SCOREBOARD.replace("{slug}", ESPN_SLUGS[code]).replace("{date}", date))
-        .then(data => ({ code, data }))));
-    const ok = settled.filter(r => r.status === "fulfilled").map(r => r.value);
-    if (!ok.length) throw new Error("ESPN no disponible");
-
-    const matches = [];
-    ok.forEach(({ code, data }) => (data.events || []).forEach(ev => {
-      const m = normalizeEspnEvent(ev, code);
-      if (m) matches.push(m);
-    }));
-    renderLiveEspn(matches, settled.length - ok.length);
+    // Una sola petición trae todas las ligas; las no cubiertas se descartan.
+    const data = await fetchWithTimeout(ESPN_SCOREBOARD.replace("{date}", date));
+    if (!Array.isArray(data.events)) throw new Error("ESPN no disponible");
+    const matches = data.events.map(ev => {
+      const code = ESPN_LEAGUE_IDS[/~l:(\d+)/.exec(ev.uid || "")?.[1]];
+      return code ? normalizeEspnEvent(ev, code) : null;
+    }).filter(Boolean);
+    renderLiveEspn(matches);
 
     const now = Date.now();
     const anyLive = matches.some(m => m.state === "in");
@@ -205,7 +200,7 @@ function matchTeamKey(league, team) {
 
 // ── Render ────────────────────────────────────────────────────────────────
 
-function renderLiveEspn(matches, failedLeagues) {
+function renderLiveEspn(matches) {
   const chip = document.getElementById("liveStatusChip");
   const status = document.getElementById("liveDataStatus");
   const root = document.getElementById("live-root");
@@ -223,8 +218,7 @@ function renderLiveEspn(matches, failedLeagues) {
   if (status) {
     const t = new Date().toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
     status.textContent = `Marcadores casi en tiempo real (retraso típico < 1 min) · fuente: ESPN, datos públicos no oficiales · actualizado ${t}`
-      + (live.length ? " · se refresca cada 30 s" : "")
-      + (failedLeagues ? ` · ${failedLeagues} liga(s) sin respuesta` : "");
+      + (live.length ? " · se consulta cada 5 s" : "");
   }
 
   if (!matches.length) {
@@ -269,7 +263,8 @@ function updateLiveBadge(n) {
 
 function liveStatusLabel(m) {
   if (m.state === "in") {
-    if (/HALF/i.test(m.statusName)) return { text: "DESCANSO", cls: "ht" };
+    // Ojo: STATUS_FIRST_HALF y STATUS_SECOND_HALF son juego, no descanso.
+    if (/HALFTIME/i.test(m.statusName)) return { text: "DESCANSO", cls: "ht" };
     return { text: m.clock || m.detail || "EN JUEGO", cls: "live" };
   }
   if (m.state === "post") {

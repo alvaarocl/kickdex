@@ -185,14 +185,14 @@ function lpUpdateHeroEdge() {
   }
 
   var isLive       = edge.status === "upcoming";
-  var sourceLabel  = isLive ? "live · Bet365" : "histórico · Bet365";
+  var sourceLabel  = isLive ? "estimación · cuota previa" : "histórico · Bet365";
   var homeName     = (typeof teamDisplayName === "function" ? teamDisplayName(edge.home || "") : edge.home) || "Local";
   var awayName     = (typeof teamDisplayName === "function" ? teamDisplayName(edge.away || "") : edge.away) || "Visitante";
   var matchLabel   = homeName + " <em>vs</em> " + awayName;
   var selName      = edge.selection && (edge.selection === edge.home || edge.selection === edge.away)
     ? (typeof teamDisplayName === "function" ? teamDisplayName(edge.selection) : edge.selection)
     : edge.selection;
-  var caption      = (selName || edge.market_label) + " · " + (edge.market_label || "1X2") + " · Bet365 " + (edge.odds || "—");
+  var caption      = (selName || edge.market_label) + " · " + (edge.market_label || "1X2") + (isLive ? " · mejor cuota " : " · Bet365 ") + (edge.odds || "—");
 
   if (statusEl)  statusEl.textContent = sourceLabel;
   if (matchEl)   matchEl.innerHTML    = matchLabel;
