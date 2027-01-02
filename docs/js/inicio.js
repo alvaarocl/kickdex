@@ -613,7 +613,7 @@ function buildFixtureCard(f, isResult) {
   if (topEdge) {
     var edgeSrc = topEdge.odds_source
       ? "mejor cuota " + escHtml(String(topEdge.odds || ""))
-      : "Bet365 cierre " + escHtml(String(topEdge.odds || ""));
+      : (topEdge.odds_kind === "closing" ? "Bet365 cierre " : "Bet365 previa ") + escHtml(String(topEdge.odds || ""));
     var conf = topEdge.confidence ? " · confianza " + escHtml(String(topEdge.confidence)) : "";
     edgeBadge = '<span class="fx-edge-badge" title="' + escHtml(String(topEdge.selection || "")) +
       " · " + edgeSrc + conf + '">' +

@@ -31,7 +31,7 @@ RECENT_SEASONS = 3
 
 # Desde el punto de vista del equipo: x = propio, xa = del rival.
 MATCH_COLS = ["d", "lg", "opp", "h", "gf", "ga", "htf", "hta", "s", "sa", "st", "sta", "c", "ca",
-              "f", "fa", "y", "ya", "r", "ra", "ref", "ow", "od", "ol"]
+              "f", "fa", "y", "ya", "r", "ra", "ref", "ow", "od", "ol", "oc"]
 PLAYER_COLS = ["d", "lg", "opp", "h", "xi", "min", "gls", "ast", "sh", "sot", "fls", "fld", "y", "r"]
 ALLOWED_COLS = ["d", "lg", "h", "min", "sh", "sot", "fls", "fld", "y"]
 # columna propia → (columna del local, columna del visitante) en football-data
@@ -56,6 +56,20 @@ def _odd(v: Any) -> float | None:
         return None
 
 
+# Cuotas 1X2 por orden de preferencia. Siempre las tres de la misma casa. Las
+# columnas con C son de cierre; las demás se recogen días antes del partido.
+ODDS_TRIPLES = [(("AvgCH", "AvgCD", "AvgCA"), 1), (("PSCH", "PSCD", "PSCA"), 1), (("B365CH", "B365CD", "B365CA"), 1),
+                (("AvgH", "AvgD", "AvgA"), 0), (("B365H", "B365D", "B365A"), 0)]
+
+
+def pick_odds(row: dict[str, Any]) -> tuple[list[float | None], int | None]:
+    for cols, closing in ODDS_TRIPLES:
+        odds = [_odd(row.get(c)) for c in cols]
+        if all(odds):
+            return odds, closing
+    return [None, None, None], None
+
+
 def _text(v: Any) -> str | None:
     return v.strip() or None if isinstance(v, str) else None
 
@@ -64,11 +78,10 @@ def two_sides(row: dict[str, Any]) -> list[tuple[str, dict[str, Any]]]:
     """Una fila de football-data → la vista de cada equipo."""
     out = []
     base = {"d": row["date"], "lg": row["Div"], "ref": _text(row.get("Referee"))}
-    odds = [_odd(row.get(a)) or _odd(row.get(b)) for a, b in
-            (("AvgCH", "B365H"), ("AvgCD", "B365D"), ("AvgCA", "B365A"))]
+    odds, closing = pick_odds(row)
     for home in (True, False):
         m = {**base, "h": int(home), "opp": row["AwayTeam" if home else "HomeTeam"],
-             "ow": odds[0 if home else 2], "od": odds[1], "ol": odds[2 if home else 0]}
+             "ow": odds[0 if home else 2], "od": odds[1], "ol": odds[2 if home else 0], "oc": closing}
         for own, (hc, ac) in PAIRS.items():
             m[own] = _int(row.get(hc if home else ac))
             m[AGAINST[own]] = _int(row.get(ac if home else hc))
@@ -230,7 +243,7 @@ def main() -> int:
     if df.empty:
         print("ERROR: sin CSV históricos; no se tocan los datos por equipo")
         return 1
-    wanted = ["Div", "HomeTeam", "AwayTeam", "Referee", "AvgCH", "AvgCD", "AvgCA", "B365H", "B365D", "B365A",
+    wanted = ["Div", "HomeTeam", "AwayTeam", "Referee", *(c for cols, _ in ODDS_TRIPLES for c in cols),
               *(c for pair in PAIRS.values() for c in pair)]
     dates = df["Date"].dt.strftime("%Y-%m-%d")
     df = df[[c for c in wanted if c in df.columns]].copy()

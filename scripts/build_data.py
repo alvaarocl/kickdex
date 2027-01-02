@@ -1054,7 +1054,7 @@ def build_edges(df) -> dict:
     empty = {
         "updated_at": datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
         "season": CURRENT_SEASON_LABEL,
-        "source": "football-data.co.uk Bet365 closing odds",
+        "source": "football-data.co.uk Bet365 (cierre o previa, ver odds_kind)",
         "status": "empty",
         "top": None,
         "items": [],
@@ -1087,7 +1087,14 @@ def build_edges(df) -> dict:
         if not home or not away:
             continue
 
-        odds = {market: _first_decimal(row, columns) for market, columns, _ in markets}
+        # Las tres cuotas del mismo momento: cierre si está completo; si no, las
+        # previas. Antes se mezclaban y se etiquetaba todo como "cierre".
+        odds, odds_kind = {}, None
+        for i, kind in enumerate(("closing", "pre_match")):
+            odds = {market: _first_decimal(row, (columns[i],)) for market, columns, _ in markets}
+            if all(odds.values()):
+                odds_kind = kind
+                break
         if not any(odds.values()):
             continue
 
@@ -1130,6 +1137,7 @@ def build_edges(df) -> dict:
                 "market_label": label,
                 "selection": selection,
                 "odds": round(float(market_odds), 2),
+                "odds_kind": odds_kind,
                 "probability": _safe(model_probability, decimals=4),
                 "implied_probability": _safe(implied, decimals=4),
                 "edge_pct": round(edge_pct, 2),
@@ -1161,7 +1169,7 @@ def build_edges(df) -> dict:
     return {
         "updated_at": datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
         "season": CURRENT_SEASON_LABEL,
-        "source": "football-data.co.uk Bet365 closing odds",
+        "source": "football-data.co.uk Bet365 (cierre o previa, ver odds_kind)",
         "status": status,
         "top": top,
         "items": items[:300],

@@ -56,3 +56,10 @@ def test_concedido_por_linea_usa_la_posicion_habitual_del_suplente():
     got = bs.allowed_by_line(rows)["A"]
     assert got["F"] == [["2026-12-02", "SP1", 1, 90, 3, 0, 0, 0, 0], ["2026-12-09", "SP1", 1, 20, 2, 0, 0, 0, 0]]
     assert got["D"][0][6] == 2 and set(got) == {"F", "D"}
+
+
+def test_cuotas_de_una_sola_casa_y_marcadas_si_son_de_cierre():
+    row = {"AvgCH": 2.1, "AvgCD": None, "AvgCA": 3.9, "B365H": 2.0, "B365D": 3.0, "B365A": 4.0}
+    assert bs.pick_odds(row) == ([2.0, 3.0, 4.0], 0)
+    assert bs.pick_odds({**row, "AvgCD": 3.3}) == ([2.1, 3.3, 3.9], 1)
+    assert bs.pick_odds({}) == ([None, None, None], None)
