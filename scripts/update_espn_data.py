@@ -547,10 +547,10 @@ def update(leagues: list[str], days_ahead: int = 3, workers: int = 8, max_second
     print(f"OK clasificaciones ESPN: {len(standings)} ligas")
     known, last_by_league = _existing(OUT_PATH)
     known_players, last_players = _existing_players(PLAYERS_PATH)
-    # La ventana empieza en la fecha más antigua pendiente de árbitros o jugadores.
-    for code in leagues:
-        a, b = last_by_league.get(code), last_players.get(code)
-        last_by_league[code] = min(a, b) if a and b else ""
+    # La ventana la marcan solo los jugadores. Antes también los árbitros, y desde
+    # que ESPN dejó de publicarlos (sep-2026) cada ejecución repetía >1.300
+    # resúmenes ya conocidos. El árbitro lo completa update_referees_fdorg.py.
+    last_by_league = {code: last_players.get(code, "") for code in leagues}
     today = date.today()
     season_start = date.fromisoformat(CURRENT_SEASON_START)
 
@@ -595,7 +595,7 @@ def update(leagues: list[str], days_ahead: int = 3, workers: int = 8, max_second
                 if item and scores.get("home") not in (None, "") and scores.get("away") not in (None, ""):
                     item.update({"status": "finished", "home_score": int(scores["home"]), "away_score": int(scores["away"])})
                     results[(code, item["date"], item["home"], item["away"])] = item
-            if state == "post" and (f"espn:{ev['id']}" not in known or str(ev["id"]) not in known_players):
+            if state == "post" and str(ev["id"]) not in known_players:
                 finished.append((code, slug, ev))
             elif state == "pre" and day >= today:
                 if day <= today + timedelta(days=days_ahead):

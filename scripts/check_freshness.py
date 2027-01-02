@@ -11,9 +11,10 @@ Se ejecuta DESPUÉS del commit, así nunca bloquea la publicación de datos.
 
 from __future__ import annotations
 
+import csv
 import json
 import sys
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -81,8 +82,49 @@ def check(now: datetime | None = None) -> list[str]:
     return problems
 
 
+# ── Contenido, no solo fecha del fichero ──────────────────────────────────
+# Los árbitros estuvieron congelados del 20-sep-2026 a ene-2027 con todo en verde:
+# el fichero se reescribía a diario, pero sin partidos nuevos. Aquí se compara el
+# último partido con árbitro de cada liga con el último partido jugado.
+MAX_REFEREE_LAG_DAYS = 14
+# Ligas con una fuente de árbitros operativa. En el resto el retraso se informa
+# sin fallar: no hay nada que arreglar hasta que se añada una fuente.
+REFEREE_LEAGUES_WITH_SOURCE = {"SP1", "E0", "E1", "I1", "D1", "F1", "N1"}
+
+
+def referee_lag(last_match: dict[str, str], last_referee: dict[str, str]) -> dict[str, int]:
+    """Días entre el último partido jugado y el último con árbitro, por liga."""
+    epoch = "1970-01-01"
+    return {
+        lg: (date.fromisoformat(day) - date.fromisoformat(last_referee.get(lg) or epoch)).days
+        for lg, day in last_match.items()
+    }
+
+
+def check_referees() -> list[str]:
+    last_match: dict[str, str] = {}
+    try:
+        with (ROOT / "DATOS" / "espn_player_matches.csv").open(encoding="utf-8", newline="") as fh:
+            for r in csv.DictReader(fh):
+                last_match[r["league"]] = max(last_match.get(r["league"], ""), r["date"])
+        referees = json.loads((DATA / "referees.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError, KeyError) as exc:
+        return [f"árbitros: no se pudo comprobar ({exc})"]
+    last_ref: dict[str, str] = {}
+    for r in referees:
+        last_ref[r["league"]] = max(last_ref.get(r["league"], ""), r.get("last_match") or "")
+    problems = []
+    for lg, lag in sorted(referee_lag(last_match, last_ref).items()):
+        late = lag > MAX_REFEREE_LAG_DAYS
+        print(f"  {'OLD' if late else 'OK '} árbitros {lg}: último partido con árbitro {last_ref.get(lg) or 'nunca'}"
+              + ("" if lg in REFEREE_LEAGUES_WITH_SOURCE else " (liga sin fuente de árbitros)"))
+        if late and lg in REFEREE_LEAGUES_WITH_SOURCE:
+            problems.append(f"árbitros {lg}: {lag} días por detrás de los partidos")
+    return problems
+
+
 def main() -> int:
-    problems = check()
+    problems = check() + check_referees()
     if problems:
         print("\nDATOS DESACTUALIZADOS:")
         for p in problems:

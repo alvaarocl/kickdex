@@ -71,6 +71,15 @@ jobs:
         timeout-minutes: 8
         run: python scripts/update_espn_data.py --max-seconds 360
 
+      - name: Update referees (football-data.org)
+        # ESPN ya no publica el árbitro; va después de ESPN porque cruza con
+        # las tarjetas y faltas de sus partidos.
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+        run: python scripts/update_referees_fdorg.py
+
       - name: Update match odds (The Odds API)
         continue-on-error: true
         env:
@@ -93,6 +102,9 @@ jobs:
         env:
           KICKDEX_SKIP_PLAYER_DOWNLOADS: "1"
         run: python scripts/build_data.py
+
+      - name: Build per-team data
+        run: python scripts/build_shards.py
 
       - name: Update official suspension feed
         run: python scripts/update_suspensions.py --fetch
