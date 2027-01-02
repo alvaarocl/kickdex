@@ -1,4 +1,37 @@
 {
- "updated_at": "2027-01-01T20:51:37Z",
- "items": []
+ "updated_at": "2027-01-02T12:29:47Z",
+ "items": [
+  {
+   "league": "E0",
+   "date": "2027-01-02",
+   "home": "Brighton",
+   "away": "Man United",
+   "referee": "Paul Tierney",
+   "source": "football-data.org"
+  },
+  {
+   "league": "I1",
+   "date": "2027-01-02",
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "referee": "Luca Pairetto",
+   "source": "football-data.org"
+  },
+  {
+   "league": "I1",
+   "date": "2027-01-02",
+   "home": "Torino",
+   "away": "Venezia",
+   "referee": "Claudio Allegretta",
+   "source": "football-data.org"
+  },
+  {
+   "league": "SP1",
+   "date": "2027-01-02",
+   "home": "Vallecano",
+   "away": "Ath Madrid",
+   "referee": "Carlos Muñiz Muñoz",
+   "source": "football-data.org"
+  }
+ ]
 }
